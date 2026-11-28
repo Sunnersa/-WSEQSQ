@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "adaptive_particles",
+  "version": "${version}",
+  "name": "Adaptive Particles",
+  "description": "An adaptive player particle system with aura and formation modes.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.nyris.adaptiveparticles.AdaptiveParticlesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
